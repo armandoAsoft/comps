@@ -1,0 +1,15 @@
+<app-divider>Modal Component</app-divider>
+<button (click)="onClick()">Show Modal</button>
+@if(modalOpen()) {
+  <app-modal (close)="onClick()">
+    <div modalTitle>I am REUSABLE modal windows!!</div>
+    <p>
+      I am REUSABLE modal windows!!
+    </p>
+    <ng-content modalFooter>
+      <button class="ui button" (click)="onClick()">Close me!</button>
+    </ng-content>
+  </app-modal>
+}
+<app-divider>Accordion Component</app-divider>
+<app-accordion [items]="items"></app-accordion>

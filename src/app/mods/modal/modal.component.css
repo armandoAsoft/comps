@@ -1,0 +1,18 @@
+.actions:empty {
+  display: none;
+}
+
+.actions-default {
+  display: none;
+}
+
+.actions:empty + .actions-default {
+  display: block;
+}
+
+.ui.modal > .close {
+  top: 1rem;
+  right: 1rem;
+  left: unset;
+  color: black;
+}

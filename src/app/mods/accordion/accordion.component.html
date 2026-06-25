@@ -1,0 +1,13 @@
+<div class="ui accordion styled">
+  @for(item of items(); track item; let i = $index) {
+    <div class="title" 
+        [class.active]="i === openItemIndex()"
+        (click)="onClick(i)">
+      <i class="dropdown icon"></i>
+      {{item.title}}
+    </div>
+    <div class="content" [class.active]="i === openItemIndex()">
+      {{item.content}}
+    </div>
+  }
+</div>
